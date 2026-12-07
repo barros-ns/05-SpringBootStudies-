@@ -16,6 +16,11 @@ public class DemoSecurityConfig {
         return new JdbcUserDetailsManager(dataSource);
     }
 
+    //Just to Mention, the Bcrypt password is accessible through: https://www.bcryptcalculator.com/encode
+    //Generate a password through the site and apply it to the configs of the user's password.
+    //So instead of {noop}password use {bcrypt}bcryptPassword
+    //There are materials in the sql-scripts package that has a lot of examples
+
 }
 
 //@Bean
